@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="theme-color" content="#0077ff" />
+  <title>Gvk — Modern Catalog</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">Gvk</a>
+
+      <div class="header-actions">
+        <div class="search-inline">
+          <input id="header-search" type="search" placeholder="Search products..." aria-label="Search products">
+        </div>
+
+        <nav class="main-nav">
+          <a href="index.html" class="nav-link">Catalog</a>
+          <a href="cart.html" class="nav-link nav-cart">Cart <span class="cart-count" id="nav-cart-count">0</span></a>
+          <button id="nav-login" class="btn small ghost">Login</button>
+          <button id="nav-register" class="btn small">Register</button>
+          <button id="nav-logout" class="btn small hidden">Logout</button>
+          <div class="user-bubble" id="nav-user" title="Signed in user"></div>
+        </nav>
+      </div>
+    </div>
+
+    <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
+  </header>
+
+  <main class="container main-grid">
+    <section class="hero">
+      <h1>Find Your Next Favorite Thing</h1>
+      <p>Responsive shopping demo using CSS Grid & Flexbox — client-side auth and cart with localStorage.</p>
+    </section>
+
+    <section class="catalog">
+      <div class="catalog-controls">
+        <input type="search" id="search" placeholder="Search products..." />
+        <select id="sort">
+          <option value="default">Sort</option>
+          <option value="price-asc">Price: Low to High</option>
+          <option value="price-desc">Price: High to Low</option>
+        </select>
+      </div>
+
+      <div id="product-grid" class="product-grid" aria-live="polite"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <small>&copy; 2026 Gvk     — Demo</small>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>

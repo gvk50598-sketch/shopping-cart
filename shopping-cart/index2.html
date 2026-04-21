@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Login — Gvk</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">Gvk</a>
+
+      <div class="header-actions">
+        <div class="search-inline">
+          <input id="header-search" type="search" placeholder="Search products..." aria-label="Search products">
+        </div>
+
+        <nav class="main-nav">
+          <a href="index.html" class="nav-link">Catalog</a>
+          <a href="cart.html" class="nav-link nav-cart">Cart <span class="cart-count" id="nav-cart-count">0</span></a>
+          <button id="nav-login" class="btn small ghost">Login</button>
+          <button id="nav-register" class="btn small">Register</button>
+          <button id="nav-logout" class="btn small hidden">Logout</button>
+          <div class="user-bubble" id="nav-user" title="Signed in user"></div>
+        </nav>
+      </div>
+    </div>
+
+    <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
+  </header>
+
+  <main class="container form-page">
+    <form id="login-form" class="card form-card" aria-label="Login">
+      <h2>Welcome back</h2>
+      <label>
+        Username
+        <input required type="text" id="login-username">
+      </label>  
+      <label>
+        Password
+        <div class="password-field">
+          <input required type="password" id="login-password">
+          <button type="button" class="btn small ghost pwd-toggle" data-target="login-password" aria-label="Show password">Show</button>
+        </div>
+      </label>
+      <button class="btn">Login</button>
+      <p class="muted">Don't have an account? <a href="register.html">Register</a></p>
+      <div id="login-message" role="status" aria-live="polite"></div>
+    </form>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <small>&copy; 2026 Gvk — Demo</small>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>

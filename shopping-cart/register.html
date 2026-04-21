@@ -1,0 +1,72 @@
+  <!doctype html>
+  <html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Register — Gvk</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="index.html">Gvk</a>
+
+        <div class="header-actions">
+          <div class="search-inline">
+            <input id="header-search" type="search" placeholder="Search products..." aria-label="Search products">
+          </div>
+
+          <nav class="main-nav">
+            <a href="index.html" class="nav-link">Catalog</a>
+            <a href="cart.html" class="nav-link nav-cart">Cart <span class="cart-count" id="nav-cart-count">0</span></a>
+            <button id="nav-login" class="btn small ghost">Login</button>
+            <button id="nav-register" class="btn small">Register</button>
+            <button id="nav-logout" class="btn small hidden">Logout</button>
+            <div class="user-bubble" id="nav-user" title="Signed in user"></div>
+          </nav>
+        </div>
+      </div>
+
+      <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
+    </header>
+
+    <main class="container form-page">
+      <form id="register-form" class="card form-card" aria-label="Register">
+        <h2>Create an account</h2>
+        <label>
+          Username
+          <input required type="text" id="reg-username" minlength="3">
+        </label>
+        <label>
+          Email
+          <input required type="email" id="reg-email">
+        </label>
+        <label>
+          Password
+          <div class="password-field">
+            <input required type="password" id="reg-password" minlength="6">
+            <button type="button" class="btn small ghost pwd-toggle" data-target="reg-password" aria-label="Show password">Show</button>
+          </div>
+        </label>
+        <label>
+          Confirm Password
+          <div class="password-field">
+            <input required type="password" id="reg-password-confirm" minlength="6">
+            <button type="button" class="btn small ghost pwd-toggle" data-target="reg-password-confirm" aria-label="Show password">Show</button>
+          </div>
+        </label>
+        <button class="btn">Register</button>
+        <p class="muted">Already have an account? <a href="login.html">Login</a></p>
+        <div id="reg-message" role="status" aria-live="polite"></div>
+      </form>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <small>&copy; 2026 Gvk — Demo</small>
+      </div>
+    </footer>
+
+    <script src="script.js" defer></script>
+  </body>
+  </html>

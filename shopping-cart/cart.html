@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Cart — Gvk</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">Gvk</a>
+
+      <div class="header-actions">
+        <div class="search-inline">
+          <input id="header-search" type="search" placeholder="Search products..." aria-label="Search products">
+        </div>
+
+        <nav class="main-nav">
+          <a href="index.html" class="nav-link">Catalog</a>
+          <a href="cart.html" class="nav-link nav-cart">Cart <span class="cart-count" id="nav-cart-count">0</span></a>
+          <button id="nav-login" class="btn small ghost">Login</button>
+          <button id="nav-register" class="btn small">Register</button>
+          <button id="nav-logout" class="btn small hidden">Logout</button>
+          <div class="user-bubble" id="nav-user" title="Signed in user"></div>
+        </nav>
+      </div>
+    </div>
+
+    <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
+  </header>
+
+  <main class="container cart-page">
+    <section class="card">
+      <h2>Your Cart</h2>
+      <div id="cart-list" class="cart-list" aria-live="polite"></div>
+      <div class="cart-summary">
+        <div class="summary-left">
+          <input id="coupon" placeholder="Coupon code" class="coupon-input" />
+        </div>
+        <div class="summary-right">
+          <div>Subtotal: <strong id="cart-subtotal">₹0</strong></div>
+          <button id="checkout-btn" class="btn" disabled>Checkout</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <small>&copy; 2026 Gvk — Demo</small>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
